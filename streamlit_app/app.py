@@ -85,7 +85,7 @@ st.markdown("""
 st.markdown("""
 <div class="header-banner">
     <h1>💙 Financial Stress & Heart Disease Risk Predictor</h1>
-    <p>Research by <strong>Hari Vykuntapu</strong> | MS Artificial Intelligence, Southwest Baptist University</p>
+    <p>Research by <strong>Hari Vykuntapu</strong></p>
 </div>
 """, unsafe_allow_html=True)
 
@@ -388,7 +388,7 @@ with tab_about:
     with col_bio:
         st.markdown('<div class="section-header">About</div>', unsafe_allow_html=True)
         st.markdown("""
-        I'm **Hari Vykuntapu**, an MS AI student, and this project grew out of something that kept
+        I'm **Hari Vykuntapu**, and this project grew out of something that kept
         bothering me: almost every heart disease risk model I read about assumes you have clinical data.
         Cholesterol panels, blood pressure cuffs, maybe an EKG. But what about the 30 million Americans
         who skip doctor visits because they can't afford them?
@@ -434,16 +434,12 @@ with tab_about:
 
         ---
 
-        **Program**
-        MS Artificial Intelligence
-        Southwest Baptist University
-        United States
         """)
 
 # ── Footer ────────────────────────────────────────────────────────────────────
 st.markdown("""
 <div class="footer">
-    © 2025 Hari Vykuntapu · MS Artificial Intelligence, Southwest Baptist University ·
+    © 2025 Hari Vykuntapu ·
     Research: Financial Stress & Heart Disease Risk Prediction · Data: CDC BRFSS 2015
 </div>
 """, unsafe_allow_html=True)
