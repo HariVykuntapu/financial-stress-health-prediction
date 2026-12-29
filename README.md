@@ -15,7 +15,7 @@
 
 ---
 
-**Hari Vykuntapu** · MS Artificial Intelligence · Southwest Baptist University
+**Hari Vykuntapu**
 
 </div>
 
@@ -155,8 +155,6 @@ streamlit run streamlit_app/app.py
 <td>
 
 **Hari Vykuntapu**
-MS Artificial Intelligence
-Southwest Baptist University, United States
 
 </td>
 <td>
